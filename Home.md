@@ -90,6 +90,21 @@ Tecnologías como Apache Spark, Airflow y dbt se utilizan ampliamente en platafo
 En el ámbito académico, universidades e instituciones educativas implementan soluciones de datos para gestionar la información organizacional, automatizar procesos e impulsar la transformación digital.
 
 -----
+## Herramientas y Tecnologías
+
+# V. Herramientas y Tecnologías
+
+| Herramienta | Función Principal |
+|---|---|
+| Apache Spark | Procesamiento distribuido y análisis de grandes volúmenes de datos. |
+| Apache Airflow | Orquestación y automatización de pipelines de datos. |
+| Prefect | Gestión y monitoreo de flujos de trabajo en Python. |
+| dbt | Transformación y modelado analítico mediante SQL. |
+| Python | Lenguaje utilizado para automatización y procesamiento de datos. |
+| SQL | Consulta y manipulación de bases de datos. |
+| Power BI | Visualización y análisis de información mediante dashboards. |
+
+-----
 
 ## Referencias
 
