@@ -8,3 +8,7 @@ Autor: David Merino
 Institución: Universidad Técnica Particular de Loja 
 
 -----------------------------------------------
+La Ingeniería de Datos es la rama encargada de planificar, crear y gestionar sistemas que puedan recolectar, transformar, almacenar y distribuir datos de manera eficaz para el análisis, la inteligencia artificial y la toma de decisiones.
+
+------------------
+## Referencias 
