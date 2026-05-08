@@ -16,6 +16,16 @@ Finalmente, se revisan tendencias relacionadas con procesamiento distribuido, al
 
 ---
 
+## Introducción
+
+En la actualidad, el crecimiento de los datos ha transformado la manera en que las organizaciones almacenan, procesan y utilizan la información. Empresas, universidades e instituciones generan diariamente grandes volúmenes de datos provenientes de plataformas digitales, sistemas administrativos y servicios en la nube, lo que ha impulsado la necesidad de implementar soluciones tecnológicas eficientes y escalables.
+
+Dentro de este contexto surge la Ingeniería de Datos, disciplina encargada de diseñar y mantener arquitecturas capaces de recopilar, transformar y distribuir datos para procesos de analítica, automatización e inteligencia artificial. Según [Databricks](https://www.databricks.com/glossary/data-engineering?utm_source=chatgpt.com)
+, esta área se ha convertido en uno de los pilares fundamentales de los ecosistemas modernos de datos debido a la creciente demanda de procesamiento masivo de información.
+
+Actualmente, tecnologías como Apache Spark, Apache Airflow y arquitecturas Lakehouse permiten automatizar pipelines de datos y optimizar procesos ETL/ELT en entornos institucionales. Por ello, el presente estado del arte analiza las principales herramientas, arquitecturas y tendencias de la Ingeniería de Datos moderna, enfatizando su aplicación dentro de organizaciones y universidades en procesos de transformación digital.
+-- 
+
 ## Referencias
 
 - Kreps, J., Narkhede, N., & Rao, J. (2011). *Kafka: A Distributed Messaging System for Log Processing*. NetDB. Microsoft Research.
