@@ -1,7 +1,7 @@
 
 # Ingeniería de Datos
 
-- **Autor:** David Merino  
+- **Nombre:** David Merino  
 - **Institución:** Universidad Técnica Particular de Loja  
 
 ---
