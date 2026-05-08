@@ -120,7 +120,7 @@ En el ámbito académico, universidades e instituciones educativas implementan s
 ----
 ## Conclusiones
 
-# VII. Conclusiones
+### VII. Conclusiones
 
 La Ingeniería de Datos se ha convertido en una disciplina fundamental dentro de la transformación digital moderna debido al crecimiento constante de la información generada por organizaciones e instituciones.
 
@@ -132,8 +132,30 @@ Asimismo, tendencias como arquitecturas Lakehouse, procesamiento en tiempo real 
 
 ## Referencias
 
-- Kreps, J., Narkhede, N., & Rao, J. (2011). *Kafka: A Distributed Messaging System for Log Processing*. NetDB. Microsoft Research.
+- Apache Airflow. (2024). *Apache Airflow Documentation*. Recuperado de https://airflow.apache.org/docs/
 
-- Databricks. (2024). *What is Data Engineering?* Recuperado de: <https://www.databricks.com/glossary/data-engineering>
+- Apache Spark. (2024). *Apache Spark Documentation*. Recuperado de https://spark.apache.org/docs/latest/
 
-- Hashem, I. A. T., et al. (2015). *The rise of “big data” on cloud computing: Review and open research issues*. Information Systems, 47, 98–115.
+- AWS. (2024). *What is ETL?* Recuperado de https://aws.amazon.com/what-is/etl/
+
+- Confluent. (2024). *What is a Data Pipeline?* Recuperado de https://www.confluent.io/learn/data-pipeline/
+
+- Databricks. (2024). *What is Apache Spark?* Recuperado de https://www.databricks.com/glossary/what-is-apache-spark
+
+- Databricks. (2024). *What is Data Engineering?* Recuperado de https://www.databricks.com/glossary/data-engineering
+
+- dbt Labs. (2024). *dbt Documentation*. Recuperado de https://docs.getdbt.com/
+
+- IBM. (2024). *Data Engineering*. Recuperado de https://www.ibm.com/think/topics/data-engineering
+
+- IBM. (2024). *What is an API?* Recuperado de https://www.ibm.com/topics/api
+
+- IBM. (2024). *Data Observability*. Recuperado de https://www.ibm.com/think/topics/data-observability
+
+- Kreps, J., Narkhede, N., & Rao, J. (2011). *Kafka: A Distributed Messaging System for Log Processing*. Recuperado de https://www.microsoft.com/en-us/research/wp-content/uploads/2017/09/Kafka.pdf
+
+- Microsoft. (2024). *Team Data Science Process Overview*. Recuperado de https://learn.microsoft.com/en-us/azure/architecture/data-science-process/overview
+
+- Prefect. (2024). *Prefect Documentation*. Recuperado de https://docs.prefect.io/
+
+- Snowflake. (2024). *ETL vs ELT*. Recuperado de https://www.snowflake.com/guides/etl-vs-elt/
