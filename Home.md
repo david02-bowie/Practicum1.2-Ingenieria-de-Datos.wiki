@@ -106,6 +106,19 @@ En el ámbito académico, universidades e instituciones educativas implementan s
 
 -----
 
+## Tendencias y Futuro
+
+# VI. Tendencias y Futuro
+
+- Automatización inteligente de pipelines mediante inteligencia artificial.
+- Incremento del procesamiento de datos en tiempo real utilizando streaming.
+- Mayor adopción de arquitecturas Lakehouse en entornos empresariales y académicos.
+- Integración de tecnologías cloud para almacenamiento y procesamiento escalable.
+- Crecimiento de herramientas de observabilidad y calidad de datos.
+
+
+----
+
 ## Referencias
 
 - Kreps, J., Narkhede, N., & Rao, J. (2011). *Kafka: A Distributed Messaging System for Log Processing*. NetDB. Microsoft Research.
