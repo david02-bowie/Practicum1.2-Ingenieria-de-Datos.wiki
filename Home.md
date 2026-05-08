@@ -81,6 +81,16 @@ Metodologías como CRISP-DM y TDSP ayudan a organizar proyectos de datos mediant
 
 -----
 
+## Trabajos Relacionados
+
+Empresas como Netflix, Uber y Spotify utilizan actualmente arquitecturas de datos modernas para procesar grandes volúmenes de datos en tiempo real mediante pipelines y sistemas distribuidos.
+
+Tecnologías como Apache Spark, Airflow y dbt se utilizan ampliamente en plataformas de datos modernas para automatizar procesos y optimizar el análisis de datos.
+
+En el ámbito académico, universidades e instituciones educativas implementan soluciones de datos para gestionar la información organizacional, automatizar procesos e impulsar la transformación digital.
+
+-----
+
 ## Referencias
 
 - Kreps, J., Narkhede, N., & Rao, J. (2011). *Kafka: A Distributed Messaging System for Log Processing*. NetDB. Microsoft Research.
