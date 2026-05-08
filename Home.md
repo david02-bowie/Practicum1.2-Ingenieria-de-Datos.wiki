@@ -27,6 +27,10 @@ Actualmente, tecnologías como Apache Spark, Apache Airflow y arquitecturas Lake
 
 ------
 
+##Marco conceptual
+
+----
+
 ## Referencias
 
 - Kreps, J., Narkhede, N., & Rao, J. (2011). *Kafka: A Distributed Messaging System for Log Processing*. NetDB. Microsoft Research.
