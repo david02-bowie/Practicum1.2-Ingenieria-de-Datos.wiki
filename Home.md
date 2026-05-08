@@ -29,13 +29,13 @@ Actualmente, tecnologías como Apache Spark, Apache Airflow y arquitecturas Lake
 
 ## Marco conceptual
 
-3.1Ingeniería de datos
+### 3.1 Ingeniería de datos
 
 Una arquitectura de big data gestiona la ingesta, el procesamiento y el análisis de datos que son demasiado grandes o complejos para los sistemas de bases de datos tradicionales. 
 
 ----
 
-3.2 Procesos ETL y ELT
+### 3.2 Procesos ETL y ELT
 
 Los procesos ETL (Extract, Transform, Load) permiten extraer datos desde distintas fuentes, transformarlos según las necesidades del sistema y cargarlos en un repositorio final para su análisis. Por otro lado, el modelo ELT realiza primero la carga de los datos y posteriormente su transformación dentro del sistema de almacenamiento, permitiendo mayor flexibilidad y escalabilidad en entornos modernos de Big Data.
 
