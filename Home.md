@@ -24,6 +24,7 @@ Dentro de este contexto surge la Ingeniería de Datos, disciplina encargada de d
 , esta área se ha convertido en uno de los pilares fundamentales de los ecosistemas modernos de datos debido a la creciente demanda de procesamiento masivo de información.
 
 Actualmente, tecnologías como Apache Spark, Apache Airflow y arquitecturas Lakehouse permiten automatizar pipelines de datos y optimizar procesos ETL/ELT en entornos institucionales. Por ello, el presente estado del arte analiza las principales herramientas, arquitecturas y tendencias de la Ingeniería de Datos moderna, enfatizando su aplicación dentro de organizaciones y universidades en procesos de transformación digital.
+
 -- 
 
 ## Referencias
