@@ -22,7 +22,5 @@ Finalmente, se revisan tendencias relacionadas con procesamiento distribuido, al
 ## Referencias 
 
 -Kreps, J., Narkhede, N., & Rao, J. (2011). Kafka: A Distributed Messaging System for Log Processing. NetDB. Microsoft Research.
-
 -Databricks. (2024). What is Data Engineering? Recuperado de https://www.databricks.com/glossary/data-engineering
-
 -Hashem, I. A. T., et al. (2015). The rise of “big data” on cloud computing: Review and open research issues. Information Systems, 47, 98–115.
