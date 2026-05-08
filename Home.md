@@ -8,7 +8,7 @@
 
 ## Resumen
 
-El presente artículo expone el estado del arte de la Ingeniería de Datos moderna, analizando las arquitecturas, herramientas y metodologías utilizadas actualmente para el procesamiento y gestión eficiente de datos en entornos institucionales. Según [Databricks](https://www.databricks.com/glossary/data-engineering), la Ingeniería de Datos constituye una disciplina fundamental para diseñar sistemas capaces de recopilar, transformar y distribuir datos de forma escalable en entornos de analítica e inteligencia artificial.
+La Ingeniería de Datos es la rama encargada de planificar, crear y gestionar sistemas que puedan recolectar, transformar, almacenar y distribuir datos de manera eficaz para el análisis, la inteligencia artificial y la toma de decisiones.
 
 Asimismo, se examina la importancia de los procesos ETL/ELT, la automatización de pipelines de datos y el uso de tecnologías como Apache Spark, Apache Airflow y arquitecturas Lakehouse para responder al crecimiento exponencial de información generado por organizaciones y universidades. De acuerdo con [Kreps, Narkhede y Rao (2011)](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/09/Kafka.pdf), los sistemas distribuidos y las plataformas de procesamiento masivo se han convertido en componentes esenciales para la gestión eficiente de datos a gran escala.
 
