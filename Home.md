@@ -42,6 +42,7 @@ Los procesos ETL (Extract, Transform, Load) permiten extraer datos desde distint
 Estos procesos son fundamentales dentro de la Ingeniería de Datos debido a que facilitan la integración y organización de información proveniente de múltiples plataformas y servicios.
 
 ------
+
 ### 3.3 Pipelines de Datos
 
 Un pipeline de datos es un conjunto de procesos automatizados que permiten mover y transformar información entre diferentes sistemas. Los pipelines son utilizados para automatizar tareas relacionadas con limpieza, validación, almacenamiento y distribución de datos.
