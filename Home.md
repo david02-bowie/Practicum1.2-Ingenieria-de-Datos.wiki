@@ -50,31 +50,31 @@ Actualmente, herramientas como Apache Airflow y Prefect permiten orquestar pipel
 
 ----
 
- ## 3.4 Apache Spark y Procesamiento Distribuido
+ ### 3.4 Apache Spark y Procesamiento Distribuido
 
 Apache Spark es una plataforma de procesamiento distribuido utilizada para analizar grandes volúmenes de datos de forma rápida y escalable. Permite ejecutar tareas en múltiples nodos al mismo tiempo, optimizando el rendimiento en proyectos Big Data y análisis en tiempo real. 
 
 -----
 
-## 3.5 Orquestación de Datos
+### 3.5 Orquestación de Datos
 
 La orquestación de datos consiste en coordinar y automatizar tareas dentro de un pipeline de datos. Herramientas como Airflow y Prefect permiten programar procesos, controlar dependencias y monitorear flujos de trabajo de manera eficiente.
 
 ----
 
-## 3.6 dbt y Transformación Analítica
+### 3.6 dbt y Transformación Analítica
 
 dbt (Data Build Tool) es una herramienta utilizada para transformar datos mediante SQL versionado. Permite organizar modelos analíticos, realizar pruebas automáticas y documentar procesos dentro de proyectos de Ingeniería de Datos.
 
 ----
 
-## 3.7 Calidad y Observabilidad de Datos
+### 3.7 Calidad y Observabilidad de Datos
 
 La calidad de datos busca garantizar que la información sea correcta y confiable. La observabilidad permite monitorear pipelines y detectar errores o inconsistencias dentro de los sistemas de datos.
 
 ----
 
-## 3.8 Metodologías Modernas de Datos
+### 3.8 Metodologías Modernas de Datos
 
 Metodologías como CRISP-DM y TDSP ayudan a organizar proyectos de datos mediante etapas de análisis, preparación, modelado y despliegue. Estas metodologías mejoran la gestión y desarrollo de proyectos analíticos modernos.
 
